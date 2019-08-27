@@ -15,6 +15,7 @@
 - deposit
   - confirm
   - request
+  >- check Coming in v1.1
 - withdraw
   - confirm
   - request
