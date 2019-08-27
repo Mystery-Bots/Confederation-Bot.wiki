@@ -1,8 +1,8 @@
 # Content
-1. [Bank Commands](./#bank-commands)
-2. [Loan Commands](./#loan-commands)
-3. [Lottery Commands](./#lottery-commands)
-4. [General Commands](./#general-commands)
+1. [Bank Commands](https://github.com/Mystery-Bots/Confederation-Bot/wiki/Commands#bank-commands)
+2. [Loan Commands](https://github.com/Mystery-Bots/Confederation-Bot/wiki/Commands#loan-commands)
+3. [Lottery Commands](https://github.com/Mystery-Bots/Confederation-Bot/wiki/Commands#lottery-commands)
+4. [General Commands](https://github.com/Mystery-Bots/Confederation-Bot/wiki/Commands#general-commands)
 
 
 ## Bank commands
